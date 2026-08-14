@@ -8,7 +8,7 @@ spring:
       port: 6379
 
 rate-limiter:
-  algorithm: fixed-window
+  algorithm: token-bucket
   fixed-window:
     limit: 10
     window-seconds: 60
